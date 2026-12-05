@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA robot monitoring system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-logo">N</div>
+            <div>
+                <h1>NETRA</h1>
+                <p>ROBOT MISSION CONTROL</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="active">Dashboard</a>
+            <a href="#fleet">Fleet</a>
+            <a href="#telemetry">Telemetry</a>
+            <a href="#alerts">Alerts</a>
+        </nav>
+
+        <div class="header-actions">
+            <div class="header-right">
+                <span class="online-dot"></span>
+                <span>SYSTEM ONLINE</span>
+                <strong id="clock">28/11/2026, 15:28:18</strong>
+            </div>
+            <button id="dispatch-open" type="button">+ Dispatch Mission</button>
+        </div>
+    </header>
+
+    <main class="page">
+        <!-- KPI Summary Cards -->
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span>ROVERS ONLINE</span>
+                <h2 id="rovers-online">6/6</h2>
+                <p>Active rover units</p>
+            </article>
+
+            <article class="kpi-card">
+                <span>AVERAGE BATTERY</span>
+                <h2 id="average-battery">13%</h2>
+                <p>Fleet battery level</p>
+            </article>
+
+            <article class="kpi-card">
+                <span>OPEN ALERTS</span>
+                <h2 id="open-alerts">6</h2>
+                <p>Requires attention</p>
+            </article>
+
+            <article class="kpi-card">
+                <span>DISTANCE TODAY</span>
+                <h2 id="distance">15.1 km</h2>
+                <p>Total simulated distance</p>
+            </article>
+        </section>
+
+        <!-- Fleet Overview Bar -->
+        <section class="overview-bar">
+            <div class="overview-title">
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities</p>
+            </div>
+            <div class="live-pill">
+                <span class="online-dot"></span>
+                <span>LIVE MONITORING</span>
+            </div>
+        </section>
+
+        <!-- Fleet Management Table Panel -->
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <h3>Fleet Management</h3>
+                    <p>Campus rover information</p>
+                </div>
+                <input type="text" id="rover-search" placeholder="Search rover or zone">
+            </div>
+
+            <div class="table-wrapper">
+                <table class="fleet-table">
+                    <thead>
+                        <tr>
+                            <th>Rover ID</th>
+                            <th>Zone</th>
+                            <th>Status</th>
+                            <th>Battery</th>
+                            <th>Temperature</th>
+                            <th>Sonar Distance</th>
+                            <th>Speed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="selected-row">
+                            <td class="rover-id">R-01</td>
+                            <td>Library</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>39%</td>
+                            <td>36.9°C</td>
+                            <td>168 cm</td>
+                            <td>1.2 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="rover-id">R-02</td>
+                            <td>Admin Block</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>8%</td>
+                            <td>43.9°C</td>
+                            <td>72 cm</td>
+                            <td>0.4 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="rover-id">R-03</td>
+                            <td>R&D Block</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>0%</td>
+                            <td>33.9°C</td>
+                            <td>197 cm</td>
+                            <td>1.8 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="rover-id">R-04</td>
+                            <td>Hostel Gate</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>27%</td>
+                            <td>36.9°C</td>
+                            <td>48 cm</td>
+                            <td>0.1 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="rover-id">R-05</td>
+                            <td>Food Court</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>0%</td>
+                            <td>34.9°C</td>
+                            <td>147 cm</td>
+                            <td>0.1 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="rover-id">R-06</td>
+                            <td>Sports Arena</td>
+                            <td><span class="status-online">Online</span></td>
+                            <td>22%</td>
+                            <td>42.5°C</td>
+                            <td>205 cm</td>
+                            <td>1.6 m/s</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="panel-footer">Select a rover row to view its sensor readings and telemetry history</p>
+        </section>
+    </main>
+</body>
+</html>
+.pa
